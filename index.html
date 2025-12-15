@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HikaruX - Premium Motorcycle Showroom</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                HIKARU<span class="highlight">X</span>
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Beranda</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#featured" class="nav__link">Produk</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="https://www.yamaha-motor.co.id/part-accessories/ygp/" class="nav__link">Spesifikasi</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">Tentang</a>
+                    </li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class="ri-close-line"></i>
+                </div>
+            </div>
+
+            <div class="nav__actions">
+                <i class="ri-search-line nav__search"></i>
+                <a href="#contact" class="button nav__button">Hubungi Kami</a>
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="ri-menu-4-line"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <div class="home__data">
+                    <h1 class="home__title">
+                        RIDE THE <br> <span class="text-gradient">FUTURE</span>
+                    </h1>
+                    <p class="home__description">
+                        Rasakan sensasi rekayasa generasi terbaru. Kecepatan, kenyamanan, dan
+                        gaya yang tak tertandingi-dirancang khusus untuk pengendara sejati.
+                    </p>
+                    <div class="home__btns">
+                        <a href="#featured" class="button">Produk Kami</a>
+                        <a href="https://fast.com" class="button button--ghost">Test Ride</a>
+                    </div>
+                </div>
+
+                <div class="home__images">
+                    <div class="home__circle"></div>
+                    <img src="hikarux.jpg" alt="Sport Motorcycle" class="home__img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Section -->
+        <section class="featured section" id="featured">
+            <div class="section__title-wrapper">
+                <h2 class="section__title">Produk Unggulan</h2>
+                <span class="section__subtitle">Top Performance</span>
+            </div>
+
+            <div class="featured__container container grid">
+                <!-- Product Card 1 -->
+                <article class="featured__card">
+                    <div class="featured__img-box">
+                        <img src="mx-king.png" alt="Motorcycle 1" class="featured__img">
+                    </div>
+                    <div class="featured__data">
+                        <h3 class="featured__title">Mx King 150 Cybercity</h3>
+                        <span class="featured__price">Rp 27.725.000</span>
+                    </div>
+                    <a href="https://www.yamaha-motor.co.id/product/mx-king-150/" class="button featured__button">View
+                        Details</a>
+                    <div class="featured__specs">
+                        <div class="spec__item">
+                            <i class="ri-speed-mini-line"></i> 299 km/h
+                        </div>
+                        <div class="spec__item">
+                            <i class="ri-time-line"></i> 2.9s
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product Card 2 (Duplicate for demo) -->
+                <article class="featured__card">
+                    <div class="featured__img-box">
+                        <img src="AeroxATU.png" alt="Aerox Alpha Turbo Ultimate" class="featured__img">
+                    </div>
+                    <div class="featured__data">
+                        <h3 class="featured__title">Aerox Alpha Turbo Ultimate</h3>
+                        <span class="featured__price">Rp 41.730.000</span>
+                    </div>
+                    <a href="https://www.yamaha-motor.co.id/product/aerox-alpha/" class="button featured__button">View
+                        Details</a>
+                    <div class="featured__specs">
+                        <div class="spec__item">
+                            <i class="ri-speed-mini-line"></i> 310 km/h
+                        </div>
+                        <div class="spec__item">
+                            <i class="ri-time-line"></i> 2.7s
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product Card 3 -->
+                <article class="featured__card">
+                    <div class="featured__img-box">
+                        <img src="gear.png" alt="Motorcycle 3" class="featured__img">
+                    </div>
+                    <div class="featured__data">
+                        <h3 class="featured__title">Gear Ultima Hybrid S</h3>
+                        <span class="featured__price">Rp 21.500.000</span>
+                    </div>
+                    <a href="https://www.yamaha-motor.co.id/product/gear-ultima/" class="button featured__button">View
+                        Details</a>
+                    <div class="featured__specs">
+                        <div class="spec__item">
+                            <i class="ri-speed-mini-line"></i> 180 km/h
+                        </div>
+                        <div class="spec__item">
+                            <i class="ri-time-line"></i> 1.1s
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="about__container container grid">
+                <div class="about__data">
+                    <h2 class="section__title about__title">Tentang HikaruX <br>Inovasi Tanpa Batas</h2>
+                    <p class="about__description">
+                        HikaruX hadir untuk mendefinisikan ulang pengalaman berkendara Anda. Kami menggabungkan warisan
+                        rekayasa presisi Jepang dengan teknologi futuristik untuk menciptakan mahakarya roda dua.
+                        <br><br>
+                        Setiap motor yang kami tampilkan bukan sekadar alat transportasi, melainkan simbol kebebasan,
+                        kecepatan, dan gaya hidup premium. Komitmen kami adalah memberikan standar tertinggi bagi para
+                        pecinta adrenalin.
+                    </p>
+                    <a href="#contact" class="button">Hubungi Kami</a>
+                </div>
+                <div class="about__img">
+                    <img src="about.jpg" alt="About HikaruX" class="about__img-one">
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter / CTA -->
+        <section class="newsletter section">
+            <div class="newsletter__container container">
+                <div class="newsletter__content">
+                    <h2 class="section__title">Join Komunitas Kami</h2>
+                    <p class="newsletter__description">
+                        Berlangganan untuk mendapatkan penawaran spesial <br> pada model dan aksesoris terbaru.
+                        <br> <br>Tor monitor ketua<br> anggota selera martabak ketua<br> martabak keju ketua
+                    </p>
+                    <form action="" class="newsletter__form">
+                        <input type="email" placeholder="Enter your email" class="newsletter__input">
+                        <button class="button newsletter__button">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer section">
+        <div class="footer__container container grid">
+            <div class="footer__content">
+                <a href="#" class="footer__logo">HIKARU<span class="highlight">X</span></a>
+                <p class="footer__description">
+                    The most premium motorcycle <br> showroom for speed enthusiasts.
+                </p>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Company</h3>
+                <ul class="footer__links">
+                    <li><a href="#" class="footer__link">About Us</a></li>
+                    <li><a href="#" class="footer__link">Models</a></li>
+                    <li><a href="#" class="footer__link">Events</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Support</h3>
+                <ul class="footer__links">
+                    <li><a href="#" class="footer__link">Contact</a></li>
+                    <li><a href="#" class="footer__link">Privacy Policy</a></li>
+                    <li><a href="#" class="footer__link">Terms of Service</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Social</h3>
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link"><i class="ri-facebook-fill"></i></a>
+                    <a href="https://www.instagram.com/farhan.mzki?igsh=em50dDZjbXlxamRq" class="footer__social-link"><i
+                            class="ri-instagram-fill"></i></a>
+                    <a href="#" class="footer__social-link"><i class="ri-twitter-fill"></i></a>
+                </div>
+            </div>
+        </div>
+        <span class="footer__copy">&#169; 2025 HikaruX. All rights reserved.</span>
+    </footer>
+
+    <!-- Scroll Up -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="ri-arrow-up-line"></i>
+    </a>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
